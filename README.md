@@ -91,11 +91,3 @@ The application is available on Streamlit Community Cloud:
 https://gagan-ai-word-prediction.streamlit.app/
 
 To deploy your own copy, push the project to GitHub, connect the repository to Streamlit Community Cloud, select the correct branch and main application file, and deploy.
-
-## Author
-
-**Gagandeep Prajapati**
-
-## License
-
-No license has been specified yet. Add a `LICENSE` file to the repository if you want to make the project's reuse and distribution terms explicit.
